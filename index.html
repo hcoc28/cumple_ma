@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel de Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>¡Feliz Cumpleaños!</h1>
+    <div class="builder">
+        <aside class="steps">
+            <h2>Paso</h2>
+            <div id="stepIndicator">1 / 6</div>
+            <ol id="stepsList">
+                <li>Preparar base</li>
+                <li>Añadir primera capa</li>
+                <li>Añadir segunda capa</li>
+                <li>Aplicar glaseado y decoraciones</li>
+                <li>Colocar velas</li>
+                <li>Encender velas y celebrar</li>
+            </ol>
+            <div class="controls">
+                <button id="prevBtn">Anterior</button>
+                <button id="nextBtn">Siguiente</button>
+                <button id="autoBtn">Auto</button>
+                <button id="resetBtn">Reiniciar</button>
+            </div>
+        </aside>
+        <main class="stage">
+            <div class="cake" id="cake">
+                <div class="layer base" id="layer0"></div>
+                <div class="layer layer1" id="layer1"></div>
+                <div class="layer layer2" id="layer2"></div>
+                <div class="frosting" id="frosting"></div>
+                <div class="decorations" id="decorations"></div>
+                <div class="candles" id="candles"></div>
+            </div>
+            <div id="message" class="message">Sigue los pasos para construir tu pastel.</div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
