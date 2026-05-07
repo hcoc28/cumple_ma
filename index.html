@@ -1,44 +1,69 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pastel de Cumpleaños</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastel de Cumpleaños</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <h1>¡Feliz Cumpleaños!</h1>
-    <div class="builder">
-        <aside class="steps">
-            <h2>Paso</h2>
-            <div id="stepIndicator">1 / 6</div>
-            <ol id="stepsList">
-                <li>Preparar base</li>
-                <li>Añadir primera capa</li>
-                <li>Añadir segunda capa</li>
-                <li>Aplicar glaseado y decoraciones</li>
-                <li>Colocar velas</li>
-                <li>Encender velas y celebrar</li>
-            </ol>
-            <div class="controls">
-                <button id="prevBtn">Anterior</button>
-                <button id="nextBtn">Siguiente</button>
-                <button id="autoBtn">Auto</button>
-                <button id="resetBtn">Reiniciar</button>
-            </div>
-        </aside>
-        <main class="stage">
-            <div class="cake" id="cake">
-                <div class="layer base" id="layer0"></div>
-                <div class="layer layer1" id="layer1"></div>
-                <div class="layer layer2" id="layer2"></div>
-                <div class="frosting" id="frosting"></div>
-                <div class="decorations" id="decorations"></div>
-                <div class="candles" id="candles"></div>
-            </div>
-            <div id="message" class="message">Sigue los pasos para construir tu pastel.</div>
-        </main>
+
+  <div id="startScreen" class="start-screen">
+    <button id="startBtn">Comenzar sorpresa</button>
+  </div>
+
+  <main class="stage">
+
+    <div class="cake" id="cake">
+      <div class="plate"></div>
+
+      <div class="cake-layer layer-bottom" id="layer0">
+        <div class="icing"></div>
+      </div>
+
+      <div class="cake-layer layer-middle" id="layer1">
+        <div class="icing"></div>
+      </div>
+
+      <div class="cake-layer layer-top" id="layer2">
+        <div class="icing"></div>
+      </div>
+
+      <div class="candles" id="candles"></div>
     </div>
-    <script src="script.js"></script>
+
+    <div id="celebration" class="celebration hidden">
+      <h2>¡Feliz cumpleaños mami!</h2>
+
+      <div class="media-box">
+        <div class="photo-frame">
+          <img id="celebrationPhoto" alt="Foto de la homenajeada">
+        </div>
+
+        <div class="video-frame">
+          <video id="celebrationVideo" muted loop playsinline controls>
+            <source src="video-ma.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="main-controls">
+        <button id="pauseBtn">Detener</button>
+        <button id="restartBtn">Reiniciar</button>
+      </div>
+
+      <div id="petals" class="petals"></div>
+
+      <div class="garden-area">
+        <div id="roses" class="roses"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <audio id="birthdaySong" src="for-a-moment.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
 </body>
 </html>
